@@ -82,7 +82,7 @@ Numbers come from `scripts/verify_findings.py` on the cleaned file and match the
 - By year: 2.2% (2000), 2.7% (2005), 5.3% (2010), 2.8% (2015), 5.4% (2019), 7.1% (2020), 7.8% (2021), **7.9% (2022, the peak)**, 7.7% (2023), 6.9% (2024), 5.4% (2025), 4.0% (2026 so far). Permits from recent years can still change status.
 
 **Q5. How does the mix change?**
-- Residential permits stay at about 78–85% of all permits in every period checked.
+- Residential permits stay between 78% (2018) and 86% (2006) of all permits in every year.
 - The share of **New** work (versus Existing / renovation) fell from 60.3% (2005) to 47.2% (2010), 40.6% (2015) and a low of 35.9% (2020), then rose to 47.3% (2025).
 
 **Q6. How do neighbourhoods grow?**
